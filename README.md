@@ -9,7 +9,7 @@
 > **This mod does not modify Geometry Dash on its own.** If you *do* want to modify it, download a mod menu.
 
 > [!NOTE]
-> This mod is only useful to mod-to-mod communication (more useful to developers).
+> This mod is only useful for developers.
 
 ## Using this mod in yours
 ### Normal usage
